@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name=viewport content='width=device-width,initial-scale=1'>
+<title>Gift</title><link href='https://fonts.googleapis.com/css2?family=Pacifico&display=swap' rel='stylesheet'>
+<script src='https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js'></script>
+<style>body{margin:0;overflow:hidden;font-family:Pacifico,cursive}.p{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center}.show{display:flex}h1{font-size:clamp(32px,6vw,60px);color:#fff;text-shadow:2px 2px 8px #000}#p1{background:linear-gradient(#ffb6c1,#ff7aa2)}#p2{background:#ffb6d9}#p3{background:#ffd9ec}#p4{background:#ff9fc5}img{width:260px;max-width:80%;border-radius:20px;box-shadow:0 0 15px #000}.b{margin-top:30px;padding:16px 34px;border-radius:40px;border:0;font:28px Pacifico;background:#fff;animation:f 1.4s infinite}.gift{background:#ff4fa0;color:#fff}@keyframes f{50%{transform:translateY(-10px)}}</style></head><body>
+<div id=p1 class='p show'><h1>1 August 2026<br>A Very Special Date ❤️‍🔥</h1><img src='cat.jpg'><button class=b onclick='go(2)'>Next</button></div>
+<div id=p2 class=p><h1>Happy Girlfriend Day<br>Meri Cutiee 😘</h1><img src='photo2.jpg'><button class='b gift' onclick='go(3)'>Open Gift 🎁</button></div>
+<div id=p3 class=p><h1>Jab Ham Milenge Na<br>Apne Hatho Se Aapke Ears Me Pehenaunga 🫠</h1><img src='photo3.jpg'><button class=b onclick='go(4)'>Next</button></div>
+<div id=p4 class=p><h1>Kesa Laga Janu Mera Gift...<br>I Love You Alwayss 🙈❤️</h1></div>
+<script>
+function fx(){confetti({particleCount:180,spread:160,origin:{y:.6}})}
+setInterval(fx,1800);
+function go(n){fx();document.querySelectorAll('.p').forEach(x=>x.classList.remove('show'));document.getElementById('p'+n).classList.add('show')}
+</script></body></html>
